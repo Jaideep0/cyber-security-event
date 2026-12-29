@@ -1,26 +1,43 @@
-# Cyber security event
+<img src="assets/header.svg" alt="Cyber showcase. Security mini games for a live event." width="100%">
 
-## Overview
+Interactive security games for our booth at the Southwestern Ontario Cyber Talent Showcase (SWOCTS) in May 2025. The aim was to make topics like password security and hidden data fun for people without a technical background.
 
-This repository will stay in sync with your deployed chats on [v0.dev](https://v0.dev).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.dev](https://v0.dev).
+## What visitors could try
 
-## Deployment
+| Activity | What it teaches |
+| :-- | :-- |
+| Password challenge | How long a password would take to crack |
+| "Who am I?" | How much a username reveals across websites |
+| Photo metadata | What a photo says about where and how it was taken |
+| Hidden messages | How text can be hidden inside an image |
+| Quizzes | Common attacks and hashing |
 
-Your project is live at:
+## Built with
 
-**[https://vercel.com/jaideep0s-projects/v0-cyber-security-event](https://vercel.com/jaideep0s-projects/v0-cyber-security-event)**
+Next.js, React, TypeScript and Tailwind CSS. The tools run on a separate [FastAPI backend](https://github.com/Jaideep0/cyber-demo-backend).
 
-## Build your app
+## Run it
 
-Continue building your app on:
+```bash
+git clone https://github.com/Jaideep0/cyber-security-event.git
+cd cyber-security-event
+npm install --legacy-peer-deps
+```
 
-**[https://v0.dev/chat/projects/qcbnzW94U4W](https://v0.dev/chat/projects/qcbnzW94U4W)**
+Create a file called `.env.local` that points to the backend:
 
-## How It Works
+```text
+NEXT_PUBLIC_BACKEND_BASE_URL=http://localhost:8000
+```
 
-1. Create and modify your project using [v0.dev](https://v0.dev)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
-5. hh
+Then start it and open http://localhost:3000:
+
+```bash
+npm run dev
+```
+
+The quizzes work without the backend. The other tools need it running.
+
+## Who built it
+
+A team of three. [See everyone who contributed.](https://github.com/Jaideep0/cyber-security-event/graphs/contributors) The first version of the interface was generated with [v0](https://v0.dev), and the team built the tools and games on top of it.
